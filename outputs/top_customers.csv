@@ -1,0 +1,11 @@
+customer_rank,customer_id,customer_name,city,state,total_orders,units_bought,lifetime_revenue,avg_order_value,first_order_date,last_order_date,revenue_share_pct,cumulative_revenue_share_pct
+1,96,Lakshmi Verma,Chandigarh,Chandigarh,62,194,408192.05,6583.74,2024-09-25,2025-12-08,6.37,6.37
+2,77,Aarav Kaur,Delhi,Delhi,66,199,350200.15,5306.06,2024-02-25,2025-12-26,5.46,11.83
+3,46,Vivaan Saxena,Surat,Gujarat,50,161,299351.0,5987.02,2024-01-02,2025-12-29,4.67,16.5
+4,33,Shreya Fernandes,Bengaluru,Karnataka,33,101,210801.85,6387.93,2024-01-30,2025-11-23,3.29,19.79
+5,59,Priya Saxena,Guwahati,Assam,28,89,172281.1,6152.9,2024-03-04,2025-12-23,2.69,22.47
+6,73,Ishaan Solanki,Jaipur,Rajasthan,28,99,161524.2,5768.72,2024-01-09,2025-12-11,2.52,24.99
+7,83,Ishita Das,Kochi,Kerala,21,55,161354.75,7683.56,2024-02-09,2025-12-06,2.52,27.51
+8,71,Vihaan Mahajan,Mumbai,Maharashtra,28,75,156301.25,5582.19,2024-02-21,2025-11-28,2.44,29.95
+9,2,Karan Kulkarni,Delhi,Delhi,25,79,155735.5,6229.42,2024-01-05,2025-11-29,2.43,32.37
+10,40,Sanjay Mukherjee,Hyderabad,Telangana,24,71,149388.0,6224.5,2024-01-13,2025-12-13,2.33,34.7

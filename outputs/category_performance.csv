@@ -1,0 +1,7 @@
+category_rank,category,order_count,units_sold,revenue,gross_profit,profit_margin_pct,avg_order_value,revenue_share_pct
+1,Electronics,488,655,2430282.6,843032.6,34.69,4980.09,37.9
+2,Fashion,499,777,1788949.5,729169.5,40.76,3585.07,27.9
+3,Home & Kitchen,333,532,966331.0,398991.0,41.29,2901.89,15.07
+4,Beauty,382,673,576737.55,327767.55,56.83,1509.78,9.0
+5,Sports,215,292,481084.05,183824.05,38.21,2237.6,7.5
+6,Books,252,398,168202.95,75392.95,44.82,667.47,2.62

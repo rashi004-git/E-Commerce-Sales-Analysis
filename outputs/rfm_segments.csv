@@ -1,0 +1,7 @@
+segment,customers,revenue,avg_customer_value,avg_orders,avg_recency_days,revenue_share_pct,customer_share_pct
+Champions,23,3145104.7,136743.68,22.9,14.6,49.05,22.77
+Loyal Customers,12,1253824.1,104485.34,17.9,31.2,19.56,11.88
+At Risk,14,888864.1,63490.29,11.3,83.8,13.86,13.86
+Hibernating,37,680861.25,18401.66,3.5,162.1,10.62,36.63
+Potential Loyalists,11,415626.65,37784.24,6.5,15.6,6.48,10.89
+New Customers,4,27306.85,6826.71,2.0,17.3,0.43,3.96

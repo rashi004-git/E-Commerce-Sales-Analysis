@@ -1,0 +1,6 @@
+status,order_count,order_share_pct,order_value,value_share_pct,avg_order_value,recognized_flag
+Delivered,1100,88.42,6387238.6,88.75,5806.58,1
+Shipped,8,0.64,24349.05,0.34,3043.63,1
+Cancelled,85,6.83,470346.2,6.54,5533.48,0
+Returned,48,3.86,285798.9,3.97,5954.14,0
+Processing,3,0.24,29244.8,0.41,9748.27,0

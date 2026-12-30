@@ -1,0 +1,139 @@
+========================================================================================
+ E-COMMERCE SALES ANALYSIS - SUMMARY REPORT
+ Snapshot: 31 Dec 2025  |  Currency: INR  |  Database: ecommerce.db
+========================================================================================
+
+1. KPI OVERVIEW
+   Recognised revenue = Delivered + Shipped orders only; line revenue is net of discount.
+----------------------------------------------------------------------------------------
+   Total revenue            Rs 64,11,587.65
+   Gross profit             Rs 25,58,177.65  (39.90% margin)
+   Orders                   1,244 placed  |  1,108 recognised  |  136 excluded
+   Customers                101 active of 120  |  90.1% repeat rate
+   Average order value      Rs 5,786.63
+   Units sold               3,327  (3.00 units per recognised order)
+   Average discount         5.50% of list value
+
+2. MONTHLY REVENUE
+----------------------------------------------------------------------------------------
+   Peak month: 2025-10 with Rs 3,96,148.50 from 68 recognised orders (+17.71% MoM).
+   2025 revenue: Rs 36,25,159.60 (+30.1% vs 2024's Rs 27,86,428.05).
+
+  Month Orders Units     Revenue Gross profit MoM growth 3-mo rolling avg Cumulative revenue
+2024-01     29    76 Rs 1,45,866    Rs 58,126          -      Rs 1,45,866        Rs 1,45,866
+2024-02     29    97 Rs 2,23,835    Rs 87,715     +53.5%      Rs 1,84,851        Rs 3,69,701
+2024-03     34    95 Rs 1,74,343    Rs 74,343     -22.1%      Rs 1,81,348        Rs 5,44,044
+2024-04     32    91 Rs 1,77,909    Rs 71,979      +2.0%      Rs 1,92,029        Rs 7,21,953
+2024-05     35   105 Rs 1,93,463    Rs 79,713      +8.7%      Rs 1,81,905        Rs 9,15,416
+2024-06     39   102 Rs 2,35,558    Rs 89,618     +21.8%      Rs 2,02,310       Rs 11,50,973
+2024-07     39   123 Rs 2,33,364    Rs 93,684      -0.9%      Rs 2,20,795       Rs 13,84,337
+2024-08     44   112 Rs 2,28,331    Rs 89,601      -2.2%      Rs 2,32,418       Rs 16,12,669
+2024-09     43   131 Rs 2,71,398  Rs 1,07,848     +18.9%      Rs 2,44,365       Rs 18,84,067
+2024-10     53   150 Rs 2,94,042  Rs 1,13,522      +8.3%      Rs 2,64,591       Rs 21,78,109
+2024-11     61   178 Rs 3,43,556  Rs 1,31,456     +16.8%      Rs 3,02,999       Rs 25,21,665
+2024-12     48   149 Rs 2,64,763  Rs 1,04,923     -22.9%      Rs 3,00,787       Rs 27,86,428
+2025-01     40   132 Rs 2,85,510  Rs 1,13,070      +7.8%      Rs 2,97,943       Rs 30,71,938
+2025-02     37   111 Rs 2,16,267    Rs 87,307     -24.2%      Rs 2,55,513       Rs 32,88,204
+2025-03     43   138 Rs 2,41,476    Rs 98,576     +11.7%      Rs 2,47,751       Rs 35,29,680
+2025-04     45   137 Rs 2,76,309  Rs 1,09,849     +14.4%      Rs 2,44,684       Rs 38,05,990
+2025-05     50   138 Rs 2,61,392  Rs 1,05,692      -5.4%      Rs 2,59,726       Rs 40,67,381
+2025-06     53   177 Rs 3,52,953  Rs 1,40,603     +35.0%      Rs 2,96,885       Rs 44,20,334
+2025-07     47   139 Rs 2,83,223  Rs 1,11,693     -19.8%      Rs 2,99,189       Rs 47,03,557
+2025-08     54   200 Rs 3,59,401  Rs 1,46,861     +26.9%      Rs 3,31,859       Rs 50,62,958
+2025-09     56   186 Rs 3,36,547  Rs 1,36,947      -6.4%      Rs 3,26,390       Rs 53,99,505
+2025-10     68   216 Rs 3,96,148  Rs 1,57,288     +17.7%      Rs 3,64,032       Rs 57,95,654
+2025-11     75   188 Rs 3,42,981  Rs 1,36,621     -13.4%      Rs 3,58,559       Rs 61,38,634
+2025-12     54   156 Rs 2,72,953  Rs 1,11,143     -20.4%      Rs 3,37,361       Rs 64,11,588
+
+3. TOP 10 CUSTOMERS BY LIFETIME REVENUE
+----------------------------------------------------------------------------------------
+   Top 10 customers = 34.7% of recognised revenue (Rs 22,25,129.85); top 3 = 16.5%.
+   Leader: Lakshmi Verma (Chandigarh) with Rs 4,08,192.05 from 62 recognised orders.
+
+Rank         Customer       City Orders Lifetime revenue Avg order value Share Cumulative
+   1    Lakshmi Verma Chandigarh     62      Rs 4,08,192        Rs 6,584  6.4%       6.4%
+   2       Aarav Kaur      Delhi     66      Rs 3,50,200        Rs 5,306  5.5%      11.8%
+   3    Vivaan Saxena      Surat     50      Rs 2,99,351        Rs 5,987  4.7%      16.5%
+   4 Shreya Fernandes  Bengaluru     33      Rs 2,10,802        Rs 6,388  3.3%      19.8%
+   5     Priya Saxena   Guwahati     28      Rs 1,72,281        Rs 6,153  2.7%      22.5%
+   6   Ishaan Solanki     Jaipur     28      Rs 1,61,524        Rs 5,769  2.5%      25.0%
+   7       Ishita Das      Kochi     21      Rs 1,61,355        Rs 7,684  2.5%      27.5%
+   8   Vihaan Mahajan     Mumbai     28      Rs 1,56,301        Rs 5,582  2.4%      29.9%
+   9   Karan Kulkarni      Delhi     25      Rs 1,55,736        Rs 6,229  2.4%      32.4%
+  10 Sanjay Mukherjee  Hyderabad     24      Rs 1,49,388        Rs 6,224  2.3%      34.7%
+
+4. TOP 10 PRODUCTS BY REVENUE
+----------------------------------------------------------------------------------------
+   Top 10 of 36 products = 66.8% of recognised revenue; leader Noise-Cancelling Headphones alone = 15.7%.
+
+Rank                     Product       Category Units      Revenue Margin Share Cumulative
+   1 Noise-Cancelling Headphones    Electronics   133 Rs 10,06,674  32.6% 15.7%      15.7%
+   2            Running Sneakers        Fashion   186  Rs 5,78,150  38.9%  9.0%      24.7%
+   3           Chronograph Watch        Fashion   103  Rs 4,83,653  34.0%  7.5%      32.3%
+   4       True Wireless Earbuds    Electronics   178  Rs 4,19,832  38.5%  6.5%      38.8%
+   5      Cookware Set (5-Piece) Home & Kitchen   104  Rs 3,75,531  33.5%  5.9%      44.7%
+   6        Classic Denim Jacket        Fashion   122  Rs 3,43,086  41.3%  5.3%      50.0%
+   7  Portable Bluetooth Speaker    Electronics    87  Rs 2,88,143  36.6%  4.5%      54.5%
+   8  Mechanical Gaming Keyboard    Electronics    68  Rs 2,86,361  31.1%  4.5%      59.0%
+   9          Smart Fitness Band    Electronics    97  Rs 2,74,558  38.2%  4.3%      63.3%
+  10         Cotton Bedsheet Set Home & Kitchen   125  Rs 2,25,886  44.7%  3.5%      66.8%
+
+5. CATEGORY PERFORMANCE
+----------------------------------------------------------------------------------------
+   Largest category: Electronics with Rs 24,30,282.60 (37.9% share, 34.7% margin).
+   Highest margin: Beauty at 56.8% on Rs 5,76,737.55 revenue.
+   Note: one order can contain products from several categories, so category order counts overlap.
+
+Rank       Category Units      Revenue Gross profit Margin Share
+   1    Electronics   655 Rs 24,30,283  Rs 8,43,033  34.7% 37.9%
+   2        Fashion   777 Rs 17,88,950  Rs 7,29,170  40.8% 27.9%
+   3 Home & Kitchen   532  Rs 9,66,331  Rs 3,98,991  41.3% 15.1%
+   4         Beauty   673  Rs 5,76,738  Rs 3,27,768  56.8%  9.0%
+   5         Sports   292  Rs 4,81,084  Rs 1,83,824  38.2%  7.5%
+   6          Books   398  Rs 1,68,203    Rs 75,393  44.8%  2.6%
+
+6. ORDER STATUS SUMMARY
+----------------------------------------------------------------------------------------
+   Recognised: 1,108 orders (89.1%) worth Rs 64,11,587.65.
+   Not recognised: 136 orders worth Rs 7,85,389.90 (10.9% of order value).
+
+    Status Orders Order share  Order value Value share Avg order value Recognised
+ Delivered  1,100       88.4% Rs 63,87,239       88.8%        Rs 5,807          1
+   Shipped      8        0.6%    Rs 24,349        0.3%        Rs 3,044          1
+ Cancelled     85        6.8%  Rs 4,70,346        6.5%        Rs 5,533          0
+  Returned     48        3.9%  Rs 2,85,799        4.0%        Rs 5,954          0
+Processing      3        0.2%    Rs 29,245        0.4%        Rs 9,748          0
+
+7. RFM CUSTOMER SEGMENTS
+----------------------------------------------------------------------------------------
+   Champions + Loyal Customers: 35 customers (34.6% of base) generate 68.6% of revenue.
+   At Risk: 14 customers and Rs 8,88,864.10 revenue (13.9%) with no recognised order for ~84 days on average.
+   New Customers: 4 recent, low-frequency buyers contributing 0.4% of revenue.
+
+            Segment Customers      Revenue Avg customer value Avg orders Avg days idle Revenue share Customer share
+          Champions        23 Rs 31,45,105        Rs 1,36,744       22.9          14.6         49.0%          22.8%
+    Loyal Customers        12 Rs 12,53,824        Rs 1,04,485       17.9          31.2         19.6%          11.9%
+            At Risk        14  Rs 8,88,864          Rs 63,490       11.3          83.8         13.9%          13.9%
+        Hibernating        37  Rs 6,80,861          Rs 18,402        3.5         162.1         10.6%          36.6%
+Potential Loyalists        11  Rs 4,15,627          Rs 37,784        6.5          15.6          6.5%          10.9%
+      New Customers         4    Rs 27,307           Rs 6,827        2.0          17.3          0.4%           4.0%
+
+OUTPUT FILES
+----------------------------------------------------------------------------------------
+   Charts:
+     - charts/01_monthly_revenue_trend.png
+     - charts/02_revenue_by_category.png
+     - charts/03_top_10_products.png
+     - charts/04_top_10_customers.png
+     - charts/05_order_status_breakdown.png
+     - charts/06_customer_rfm_segments.png
+   Query results (CSV):
+     - outputs/kpi_overview.csv
+     - outputs/monthly_revenue.csv
+     - outputs/top_customers.csv
+     - outputs/top_products.csv
+     - outputs/category_performance.csv
+     - outputs/order_status_summary.csv
+     - outputs/rfm_segments.csv
+     - outputs/analysis_summary.txt
+
